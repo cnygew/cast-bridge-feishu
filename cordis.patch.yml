@@ -1,0 +1,11 @@
+- insert:
+    - id: cast-feishu-desktop-empty
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: cast-feishu-desktop-empty
+        order: 998
+        plugins: []
+    - id: cast-bridge-feishu-desktop-private
+      name: '@local/cast-bridge-feishu-desktop-private'
+      config:
+        enabled: false

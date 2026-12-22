@@ -1,0 +1,7 @@
+# Copy only this stanza into your own desktop profile overlay AFTER pairing.
+# Replace both examples. Leave disabled until setup and review are complete.
+- id: cast-bridge-feishu-desktop-private
+  config:
+    enabled: false
+    appId: 'cli_0000000000000000'
+    stateDir: 'C:\example\CastBridge\apps\cli_0000000000000000'
